@@ -5,7 +5,7 @@
 assertj = "3.27.7"
 codehead-test = "3.1.1"
 commons-io = "2.22.0"
-dagger = "2.60.1"
+dagger = "2.61"
 immutables = '2.12.3'
 jackson = '2.23.0'
 jackson_annotations = '2.23'
